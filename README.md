@@ -44,6 +44,15 @@ java -cp out PetriTests
 Passed: 17
 Failed: 0
 
+### IntelliJ IDEA Simulation
+
+![IntelliJ Main](docs/screenshots/intellij_main.png)
+
+### IntelliJ IDEA Tests
+
+![IntelliJ Tests](docs/screenshots/intellij_tests.png)
+
+
 ### Class Diagram
 
 ![Class Diagram](docs/classes.png)
